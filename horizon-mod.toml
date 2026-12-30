@@ -42,20 +42,7 @@ mixins = "4b21053b491513f3991272cca1898e39889de06c"
 
 [[native.mixin]]
 id = "smoothswapping_init"
-target = "horizon_client::game::Game<'_>::new"
+target = "horizon_client::game::Game::new"
 kind = "HEAD"
 helper = "src/mixins/game_init.rs"
 
-[[native.mixin]]
-id = "smoothswapping_draw_item"
-target = "horizon_client::game::interface::inventory_slots::Game<'_>::draw_item"
-kind = "HEAD"
-cancellable = true
-helper = "src/mixins/draw_item.rs"
-
-[[native.mixin]]
-id = "smoothswapping_draw_slot_item"
-target = "horizon_client::game::interface::inventory_slots::Game<'_>::draw_slot_item"
-kind = "HEAD"
-cancellable = true
-helper = "src/mixins/draw_slot_item.rs"
